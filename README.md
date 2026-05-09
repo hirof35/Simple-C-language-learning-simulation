@@ -70,3 +70,5 @@ int a への代入。
 MIT License
 
 「ポインタを、ただの数字ではなく、見える存在へ。」
+
+<img width="1502" height="1032" alt="スクリーンショット 2026-05-09 201328" src="https://github.com/user-attachments/assets/025b1bc1-6e5b-4191-b4be-27895ab95028" />
